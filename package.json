@@ -1,0 +1,15 @@
+{
+  "name": "multas",
+  "version": "1.0.0",
+  "description": "Practica 1 - Descubriendo TypeScript",
+  "main": "multas.ts",
+  "type": "commonjs",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "start": "node multas.ts"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
